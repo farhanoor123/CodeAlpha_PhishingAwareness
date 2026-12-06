@@ -1,4 +1,4 @@
-odeAlpha_PhishingAwareness
+codeAlpha_PhishingAwareness
 
 Phishing Awareness Training - Task 2 of the CodeAlpha Cyber Security Internship.
 
